@@ -32,8 +32,8 @@ Aplikasi desktop GUI lintas platform berbasis **Python**, **Kivy**, dan **MySQL*
 
 1. **Kloning repositori & buat *virtual environment*:**
    ```bash
-   git clone https://github.com/Lantip1412/Tugas.git
-   cd Tugas
+   git clone https://github.com/Lantip1412/aplikasi-manajemen-pelanggan-kivy.git
+   cd aplikasi-manajemen-pelanggan-kivy
    python -m venv .venv
    # Windows PowerShell:
    .venv\Scripts\Activate.ps1
